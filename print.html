@@ -419,14 +419,13 @@ fn main() {
 <pre><code class="language-console">$ cargo run
     Finished dev [unoptimized + debuginfo] target(s) in 10.16s
      Running `target/debug/grrs`
-error: The following required arguments were not provided:
-    &lt;pattern&gt;
-    &lt;path&gt;
+error: the following required arguments were not provided:
+  &lt;PATTERN&gt;
+  &lt;PATH&gt;
 
-USAGE:
-    grrs &lt;pattern&gt; &lt;path&gt;
+Usage: grrs &lt;PATTERN&gt; &lt;PATH&gt;
 
-For more information try --help
+For more information, try '--help'.
 </code></pre>
 <p>Running it passing arguments:</p>
 <pre><code class="language-console">$ cargo run -- some-pattern some-file
