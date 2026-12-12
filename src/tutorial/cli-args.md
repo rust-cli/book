@@ -185,14 +185,13 @@ Running it without any arguments:
 $ cargo run
     Finished dev [unoptimized + debuginfo] target(s) in 10.16s
      Running `target/debug/grrs`
-error: The following required arguments were not provided:
-    <pattern>
-    <path>
+error: the following required arguments were not provided:
+  <PATTERN>
+  <PATH>
 
-USAGE:
-    grrs <pattern> <path>
+Usage: grrs <PATTERN> <PATH>
 
-For more information try --help
+For more information, try '--help'.
 ```
 
 Running it passing arguments:
