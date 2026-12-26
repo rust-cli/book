@@ -45,6 +45,10 @@ name = "output-log"
 path = "src/tutorial/output-log.rs"
 
 [[bin]]
+name = "human-communication-color"
+path = "src/in-depth/human-communication-color.rs"
+
+[[bin]]
 name = "machine-communication"
 path = "src/in-depth/machine-communication.rs"
 
@@ -74,6 +78,8 @@ members = [
 ]
 
 [dependencies]
+anstream = "1"
+anstyle = "1"
 clap = { version = "4.5.4", features = ["derive"] }
 anyhow = "1.0.82"
 indicatif = "0.18.0"

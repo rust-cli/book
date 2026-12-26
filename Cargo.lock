@@ -6,6 +6,8 @@ version = 4
 name = "CLAiR"
 version = "0.1.0"
 dependencies = [
+ "anstream 1.0.0",
+ "anstyle",
  "anyhow",
  "clap",
  "crossbeam-channel",

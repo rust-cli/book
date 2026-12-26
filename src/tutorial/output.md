@@ -109,9 +109,8 @@ Always be careful when manually printing them!
 
 [escape codes]: https://en.wikipedia.org/wiki/ANSI_escape_code
 
-Ideally, you should be using a crate like `ansi_term`
-when dealing with raw escape codes
-to make your (and your user's) life easier.
+See [Using color](../in-depth/human-communication.html#using-color)
+for an example that handles escape codes for you.
 
 </aside>
 
