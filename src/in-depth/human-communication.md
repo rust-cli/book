@@ -100,6 +100,30 @@ The following log output is taken from [wasm-pack]:
  Done in 1 second
 ```
 
+## Using color
+
+Color can help readers spot errors in a long log.
+Keep the word `error` in the message
+so it still makes sense without color.
+
+Add [anstyle] and [anstream] with `cargo add anstyle anstream`.
+Use `anstyle` to choose a style
+and `anstream` to decide when to show it.
+
+```rust,ignore
+{{#include human-communication-color.rs}}
+```
+
+Here, `{red}` turns the text red
+and `{red:#}` resets the style after the word `error`.
+On a terminal that supports color, try running the example
+with and without `NO_COLOR=1`.
+By default, `anstream` also strips the color codes
+when you redirect standard error to a file.
+
+[anstyle]: https://crates.io/crates/anstyle
+[anstream]: https://crates.io/crates/anstream
+
 ## When panicking
 
 One aspect often forgotten is that
